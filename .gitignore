@@ -1,0 +1,23 @@
+node_modules/
+.next/
+out/
+.env*.local
+.DS_Store
+
+node_modules/
+.next/
+out/
+dist/
+build/
+
+.env
+.env.*
+!.env.example
+
+.vercel/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+Screenshot pengujian/
+TUGAS MINGGU 13/

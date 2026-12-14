@@ -1,0 +1,48 @@
+.gitignore
+README.md
+Screenshot pengujian/Screenshot 2026-12-07 221408.png
+Screenshot pengujian/Screenshot 2026-12-07 221512.png
+Screenshot pengujian/Screenshot 2026-12-07 221556.png
+Screenshot pengujian/Screenshot 2026-12-07 221643.png
+Screenshot pengujian/Screenshot 2026-12-07 221735.png
+Screenshot pengujian/Screenshot 2026-12-07 225339.png
+Screenshot pengujian/Screenshot 2026-12-07 230441.png
+Screenshot pengujian/Screenshot 2026-12-07 230828.png
+Screenshot pengujian/Screenshot 2026-12-07 230907.png
+Screenshot pengujian/Screenshot 2026-12-07 230935.png
+Screenshot pengujian/Screenshot 2026-12-07 231012.png
+Screenshot pengujian/Screenshot 2026-12-07 231604.png
+Screenshot pengujian/Screenshot 2026-12-07 231655.png
+Screenshot pengujian/Screenshot 2026-12-07 231731.png
+Screenshot pengujian/Screenshot 2026-12-07 231801.png
+Screenshot pengujian/Screenshot 2026-12-07 231839.png
+Screenshot pengujian/Screenshot 2026-12-14 204153.png
+Screenshot pengujian/Screenshot 2026-12-14 204346.png
+Screenshot pengujian/Screenshot 2026-12-14 204445.png
+Screenshot pengujian/Screenshot 2026-12-14 204541.png
+Screenshot pengujian/Screenshot 2026-12-14 204750.png
+Screenshot pengujian/Screenshot 2026-12-14 230947.png
+TUGAS MINGGU 13/ADR-001_ Pemilihan Strategi Rendering Modern.docx
+TUGAS MINGGU 13/Matriks Perbandingan Strategi Rendering Modern.docx
+"TUGAS MINGGU 13/Panduan Praktikum & Penyusunan Laporan \342\200\224 Pekan 13.docx"
+TUGAS MINGGU 13/week-13-rendering/README.md
+TUGAS MINGGU 13/week-13-rendering/baseline-profiling/.gitkeep
+docs/week-13-rendering/ADR-001-rendering-strategy.md
+docs/week-13-rendering/baseline-profiling/laporan-profiling.md
+docs/week-13-rendering/baseline-profiling/lighthouse-baseline-csr.png
+docs/week-13-rendering/baseline-profiling/performance-flamechart-csr.png
+docs/week-13-rendering/matriks-perbandingan.md
+jsconfig.json
+next.config.mjs
+package-lock.json
+package.json
+src/app/api/products/route.js
+src/app/baseline-csr/page.jsx
+src/app/globals.css
+src/app/isr/page.jsx
+src/app/layout.jsx
+src/app/page.jsx
+src/app/ssg/page.jsx
+src/app/ssr/page.jsx
+src/app/streaming/page.jsx
+src/lib/data.js
